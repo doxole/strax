@@ -9,5 +9,5 @@
 
 ## Скачать
 
-Готовая сборка для Windows доступна в разделе [Releases](../../releases/latest).
+Готовая сборка для Windows доступна в разделе [Releases](https://github.com/doxole/strax/releases/latest).
 
